@@ -1,18 +1,21 @@
 {
-  "name": "helptest-admin",
+  "name": "helptest-client",
   "version": "0.0.1",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "vite build",
-    "preview": "vite preview",
+    "dev": "vite --host 127.0.0.1 --port 3001 --strictPort",
+    "build": "npm run build:prod",
+    "build:dev": "VITE_API_URL=http://localhost:3000 vite build",
+    "build:prod": "VITE_API_URL=https://api.helptest.ru vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 3001 --strictPort",
     "lint": "biome check --write --formatter-enabled=true src",
     "lint:check": "biome check --formatter-enabled=false src",
     "format": "biome format --write src",
     "format:check": "biome check --linter-enabled=false src"
   },
   "dependencies": {
+    "jotai": "^2.14.0",
     "preact": "^10.26.9"
   },
   "devDependencies": {
