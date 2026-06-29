@@ -1,0 +1,23 @@
+{
+  "name": "helptest-admin",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "biome check --write --formatter-enabled=true src",
+    "lint:check": "biome check --formatter-enabled=false src",
+    "format": "biome format --write src",
+    "format:check": "biome check --linter-enabled=false src"
+  },
+  "dependencies": {
+    "preact": "^10.26.9"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.8",
+    "@preact/preset-vite": "^2.9.4",
+    "vite": "^6.3.5"
+  }
+}
